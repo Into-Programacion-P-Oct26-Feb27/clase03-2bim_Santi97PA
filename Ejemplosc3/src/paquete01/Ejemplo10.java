@@ -22,6 +22,7 @@ public class Ejemplo10 {
         // int[][] arreglo1 = {{-10, 41, 40}, {1, -2, -3}, {6, 8, -9}};
         int[][] arreglo1 = new int[3][3];
         int valorIngresado;
+        
         /*
         -10      41      40
         1       -2       -3
