@@ -38,3 +38,4 @@ public class Ejemplo01 {
     }
     
 }
+//un arreglo .length muestra el numero de filas ->
